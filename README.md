@@ -1,5 +1,18 @@
-## Hi there 👋
+# Hi, I'm Dipika Jain 👋
+## Product Leader| AI, Automotive, IoT and Platform Products
 
+I am a product leader with 20+ years of experience building software and hardware-enabled products across automotive, telecom and IoT.
+
+I specialize in translating complex customer & business problems into platform strategies, product roadmaps and measurable outcomes.
+
+### Areas of Expertise
+
+- Platfomr and portfolio startegy
+- software-defined vehicle platforms
+- AI and Voice applications
+- Connected vehicle and IoT Products
+- Product Roadmapping
+- Cross-functional product leadership
 <!--
 **DipikaPancholiJain/dipikapancholijain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
